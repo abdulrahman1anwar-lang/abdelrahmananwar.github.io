@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Abdelrahman Anwar - Aspiring Software Developer">
+    <meta name="theme-color" content="#070914">
+
+    <title>Abdelrahman Anwar | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="particles"></canvas>
+    <div class="background-glow"></div>
+
+    <!-- Navigation -->
+
+<header class="navbar">
+
+    <a href="#home" class="logo" aria-label="Go to homepage">
+        AA<span>.</span>
+    </a>
+
+    <nav id="main-navigation" aria-label="Main navigation">
+
+        <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+        <a href="#about" data-en="About" data-ar="عني">About</a>
+        <a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a>
+        <a href="#projects" data-en="Projects" data-ar="مشاريعي">Projects</a>
+        <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+
+    </nav>
+
+    <div class="navbar-actions">
+
+        <button id="language-btn" type="button">عربي</button>
+
+        <button
+            id="menu-toggle"
+            class="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="main-navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </div>
+
+</header>
+
+
+    <main>
+
+        <!-- Hero -->
+        <section class="hero" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="status">
+                    <span class="status-dot"></span>
+                    <span data-en="AVAILABLE FOR NEW IDEAS" data-ar="مستعد لأفكار جديدة">
+                        AVAILABLE FOR NEW IDEAS
+                    </span>
+                </div>
+
+                <p class="intro" data-en="HELLO, I'M" data-ar="مرحباً، أنا">
+                    HELLO, I'M
+                </p>
+
+                <h1>
+                    Abdelrahman
+                    <span>Anwar</span>
+                </h1>
+
+                <h2 data-en="Aspiring Software Developer" data-ar="مطور برمجيات طموح">
+                    Aspiring Software Developer
+                </h2>
+
+                <p class="description"
+                   data-en="I turn creative ideas into digital experiences through code, design and technology."
+                   data-ar="أحوّل الأفكار الإبداعية إلى تجارب رقمية باستخدام البرمجة والتصميم والتكنولوجيا.">
+                    I turn creative ideas into digital experiences
+                    through code, design and technology.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="primary-btn"
+                       data-en="Explore My Work" data-ar="اكتشف مشاريعي">
+                        Explore My Work
+                    </a>
+
+                    <a href="#contact" class="secondary-btn"
+                       data-en="Contact Me" data-ar="تواصل معي">
+                        Contact Me
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="core">
+                    <span>AA</span>
+                </div>
+
+                <div class="floating-card">
+                    <span>01</span>
+                    <p data-en="CREATIVE MIND" data-ar="عقل مبدع">
+                        CREATIVE MIND
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="section about" id="about">
+
+            <p class="section-label" data-en="01 / ABOUT ME" data-ar="01 / نبذة عني">
+                01 / ABOUT ME
+            </p>
+
+            <h2 data-en="Building ideas into reality." data-ar="أحوّل الأفكار إلى واقع.">
+                Building ideas into reality.
+            </h2>
+
+            <p class="section-description"
+               data-en="I'm a developer in progress, passionate about programming, artificial intelligence and building useful digital products."
+               data-ar="أنا مطور في بداية رحلتي، شغوف بالبرمجة والذكاء الاصطناعي وبناء المنتجات الرقمية.">
+                I'm a developer in progress, passionate about
+                programming, artificial intelligence and
+                building useful digital products.
+            </p>
+
+        </section>
+
+        <!-- Skills -->
+        <section class="section skills" id="skills">
+
+            <p class="section-label" data-en="02 / TECHNOLOGIES" data-ar="02 / التقنيات">
+                02 / TECHNOLOGIES
+            </p>
+
+            <h2 data-en="My Technical Skills" data-ar="مهاراتي التقنية">
+                My Technical Skills
+            </h2>
+
+            <p class="section-description"
+               data-en="Technologies I'm learning and using to build digital experiences."
+               data-ar="التقنيات التي أتعلمها وأستخدمها لبناء تجارب رقمية.">
+                Technologies I'm learning and using to build
+                digital experiences.
+            </p>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <span>01</span>
+                    <h3>HTML</h3>
+                    <p data-en="Structure" data-ar="بناء الهيكل">Structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>02</span>
+                    <h3>CSS</h3>
+                    <p data-en="Design" data-ar="التصميم">Design</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>03</span>
+                    <h3>JavaScript</h3>
+                    <p data-en="Interaction" data-ar="التفاعل">Interaction</p>
+                </div>
+
+                <div class="skill-card">
+                    <span>04</span>
+                    <h3>AI</h3>
+                    <p data-en="Exploring" data-ar="استكشاف وتعلم">Exploring</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Projects -->
+        <section class="section projects" id="projects">
+
+            <p class="section-label" data-en="03 / SELECTED WORK" data-ar="03 / أعمال مختارة">
+                03 / SELECTED WORK
+            </p>
+
+            <h2 data-en="Projects & Experiments" data-ar="مشاريعي وتجربتي">
+                Projects & Experiments
+            </h2>
+
+            <p class="section-description"
+               data-en="A collection of ideas, experiments and digital products."
+               data-ar="مجموعة من الأفكار والتجارب والمنتجات الرقمية.">
+                A collection of ideas, experiments and digital products.
+            </p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+
+                    <span class="project-number" data-en="PROJECT 01" data-ar="المشروع 01">
+                        PROJECT 01
+                    </span>
+
+                    <div class="project-icon">✧</div>
+
+                    <h3>COGNIA / EVA</h3>
+
+                    <p data-en="An AI-powered language learning experience."
+                       data-ar="منصة تعليم لغات مدعومة بالذكاء الاصطناعي.">
+                        An AI-powered language learning experience.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <span class="project-status"
+                          data-en="IN DEVELOPMENT" data-ar="قيد التطوير">
+                        IN DEVELOPMENT
+                    </span>
+
+                    <button class="project-details-btn" type="button"
+                            data-project="cognia"
+                            data-en="View Details" data-ar="عرض التفاصيل">
+                        View Details
+                    </button>
+
+                </article>
+
+                <article class="project-card">
+
+                    <span class="project-number" data-en="PROJECT 02" data-ar="المشروع 02">
+                        PROJECT 02
+                    </span>
+
+                    <div class="project-icon">⌘</div>
+
+                    <h3 data-en="COMING SOON" data-ar="قريباً">COMING SOON</h3>
+
+                    <p data-en="A new digital experience is on the way."
+                       data-ar="تجربة رقمية جديدة قيد التخطيط.">
+                        A new digital experience is on the way.
+                    </p>
+
+                    <div class="project-tags">
+                        <span data-en="EXPERIMENT" data-ar="تجربة">EXPERIMENT</span>
+                    </div>
+
+                    <span class="project-status"
+                          data-en="PLANNED" data-ar="مخطط له">
+                        PLANNED
+                    </span>
+
+                    <button class="project-details-btn" type="button"
+                            data-project="upcoming"
+                            data-en="View Details" data-ar="عرض التفاصيل">
+                        View Details
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Project Modal -->
+        <div class="project-modal" id="project-modal"
+             role="dialog" aria-modal="true"
+             aria-labelledby="modal-title" aria-hidden="true">
+
+            <div class="modal-content">
+
+                <button class="modal-close" id="modal-close"
+                        type="button" aria-label="Close dialog">
+                    &times;
+                </button>
+
+                <p class="section-label"
+                   data-en="PROJECT DETAILS" data-ar="تفاصيل المشروع">
+                    PROJECT DETAILS
+                </p>
+
+                <h2 id="modal-title">COGNIA / EVA</h2>
+
+                <p id="modal-description">
+                    COGNIA is an ambitious AI project.
+                </p>
+
+                <div class="project-tags" id="modal-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                    <span>Artificial Intelligence</span>
+                </div>
+
+                <span class="project-status" id="modal-status">
+                    IN DEVELOPMENT
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+
+            <p class="section-label" data-en="04 / GET IN TOUCH" data-ar="04 / تواصل معي">
+                04 / GET IN TOUCH
+            </p>
+
+            <h2 data-en="Let's build something great." data-ar="لنبنِ شيئاً مميزاً معاً.">
+                Let's build something great.
+            </h2>
+
+            <p data-en="Have an idea? Let's talk." data-ar="لديك فكرة؟ دعنا نتحدث.">
+                Have an idea? Let's talk.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="https://wa.me/201040147079?text=Hello%20Abdelrahman%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you."
+                   target="_blank" rel="noopener noreferrer"
+                   class="whatsapp-link" aria-label="Contact Abdelrahman on WhatsApp">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L0 24l6.4-1.7a11.8 11.8 0 0 0 5.7 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.5-8.5ZM12.1 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.5 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.5-4.4 10-9.9 10Zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-1-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.5s1.2 2.9 1.4 3.1c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.6.8.3 1.5.2 2 .1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/>
+                    </svg>
+
+                    <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+                </a>
+
+                <a href="mailto:abdulrahman.1anwar@gmail.com?subject=Portfolio%20Inquiry"
+                   class="email-link" aria-label="Send Abdelrahman an email">
+
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm9 8.5L21 7V6l-9 5.5L3 6v1l9 5.5Z"/>
+                    </svg>
+
+                    <span data-en="Email Me" data-ar="راسلني بالبريد">Email Me</span>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <button id="back-to-top" type="button"
+            aria-label="Back to top" title="Back to top">
+        ↑
+    </button>
+
+    <footer>
+        <p>
+            © <span id="year"></span>
+            <span>Abdelrahman Anwar.</span>
+            <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">
+                All rights reserved.
+            </span>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
