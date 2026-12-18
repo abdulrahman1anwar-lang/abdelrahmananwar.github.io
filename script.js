@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const modalClose = document.getElementById("modal-close");
     const modalTags = document.getElementById("modal-tags");
 
-    const projectButtons = document.querySelectorAll(".project-details-btn");
+    const projectButtons = document.querySelectorAll("button.project-details-btn[data-project]");
 
     let currentLanguage = "en";
     let currentProject = null;
