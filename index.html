@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Abdelrahman Anwar - Aspiring Software Developer">
+    <meta name="description" content="Abdelrahman Anwar - Web Development and Digital Experiences">
     <meta name="theme-color" content="#070914">
 
     <title>Abdelrahman Anwar | Portfolio</title>
@@ -19,349 +19,572 @@
     <canvas id="particles"></canvas>
     <div class="background-glow"></div>
 
-    <!-- Navigation -->
+    <!-- NAVIGATION -->
     <header class="navbar">
 
-        <a href="#home" class="logo" aria-label="Go to homepage">
-            AA<span>.</span>
-        </a>
-
-        <nav id="main-navigation" aria-label="Main navigation">
-
-            <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
-            <a href="#about" data-en="About" data-ar="عني">About</a>
-            <a href="#skills" data-en="Skills" data-ar="مهاراتي">Skills</a>
-            <a href="#projects" data-en="Projects" data-ar="مشاريعي">Projects</a>
-            <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
-
-        </nav>
+        <a href="#home" class="logo">AA<span>.</span></a>
 
         <div class="navbar-actions">
 
             <button id="language-btn" type="button">عربي</button>
 
-            <button
-                id="menu-toggle"
-                class="menu-toggle"
+            <button class="menu-toggle" id="menu-toggle"
                 type="button"
-                aria-label="Open navigation menu"
-                aria-expanded="false"
-                aria-controls="main-navigation">
-
+                aria-label="Toggle navigation"
+                aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
-
             </button>
 
         </div>
+
+        <nav id="main-navigation">
+
+            <a href="#home" data-en="Home" data-ar="الرئيسية">Home</a>
+            <a href="#about" data-en="About" data-ar="عني">About</a>
+            <a href="#skills" data-en="Skills" data-ar="المهارات">Skills</a>
+            <a href="#services" data-en="Services" data-ar="الخدمات">Services</a>
+            <a href="#why-me" data-en="Why Me" data-ar="لماذا أنا">Why Me</a>
+            <a href="#projects" data-en="Projects" data-ar="المشاريع">Projects</a>
+            <a href="#contact" data-en="Contact" data-ar="تواصل معي">Contact</a>
+
+        </nav>
 
     </header>
 
     <main>
 
-        <!-- Hero -->
+        <!-- HERO -->
         <section class="hero" id="home">
 
             <div class="hero-content reveal">
 
                 <div class="status">
                     <span class="status-dot"></span>
-                    <span data-en="AVAILABLE FOR NEW IDEAS" data-ar="مستعد لأفكار جديدة">
-                        AVAILABLE FOR NEW IDEAS
+                    <span data-en="OPEN TO FREELANCE PROJECTS"
+                        data-ar="متاح لتنفيذ مشاريع العمل الحر">
+                        OPEN TO FREELANCE PROJECTS
                     </span>
                 </div>
 
-                <p class="intro" data-en="HELLO, I'M" data-ar="مرحباً، أنا">
-                    HELLO, I'M
+                <p class="intro"
+                    data-en="WEB DEVELOPMENT & DIGITAL EXPERIENCES"
+                    data-ar="تطوير المواقع والتجارب الرقمية">
+                    WEB DEVELOPMENT & DIGITAL EXPERIENCES
                 </p>
 
                 <h1>
-                    Abdelrahman
-                    <span>Anwar</span>
+                    <span class="hero-name-first">Abdelrahman</span>
+                    <span class="hero-name-last">Anwar</span>
                 </h1>
 
-                <h2 data-en="Aspiring Software Developer" data-ar="مطور برمجيات طموح">
-                    Aspiring Software Developer
+                <h2 data-en="Modern Websites. Built Around Your Ideas."
+                    data-ar="مواقع عصرية. مصممة لتنفيذ أفكارك.">
+                    Modern Websites. Built Around Your Ideas.
                 </h2>
 
                 <p class="description"
-                   data-en="I turn creative ideas into digital experiences through code, design and technology."
-                   data-ar="أحوّل الأفكار الإبداعية إلى تجارب رقمية باستخدام البرمجة والتصميم والتكنولوجيا.">
-                    I turn creative ideas into digital experiences
-                    through code, design and technology.
+                    data-en="I create modern, responsive and user-friendly websites that help businesses build their online presence and turn ideas into digital experiences."
+                    data-ar="أعمل على إنشاء مواقع إلكترونية عصرية ومتجاوبة وسهلة الاستخدام، تساعد الشركات على بناء حضورها الرقمي وتحويل أفكارها إلى تجارب إلكترونية.">
+                    I create modern, responsive and user-friendly websites
+                    that help businesses build their online presence and
+                    turn ideas into digital experiences.
                 </p>
 
                 <div class="hero-buttons">
 
                     <a href="#projects" class="primary-btn"
-                       data-en="Explore My Work" data-ar="اكتشف مشاريعي">
-                        Explore My Work
+                        data-en="Explore My Projects"
+                        data-ar="استكشف مشاريعي">
+                        Explore My Projects
                     </a>
 
                     <a href="#contact" class="secondary-btn"
-                       data-en="Contact Me" data-ar="تواصل معي">
-                        Contact Me
+                        data-en="Let's Work Together"
+                        data-ar="لنعمل معاً">
+                        Let's Work Together
                     </a>
 
                 </div>
 
-            </div>
+                <div class="hero-highlights">
 
-            <div class="hero-visual reveal">
+                    <span data-en="Responsive Design" data-ar="تصميم متجاوب">Responsive Design</span>
+                    <span data-en="Modern UI" data-ar="واجهات عصرية">Modern UI</span>
+                    <span data-en="Web Solutions" data-ar="حلول ويب">Web Solutions</span>
 
-                <div class="orbit orbit-one"></div>
-                <div class="orbit orbit-two"></div>
-                <div class="orbit orbit-three"></div>
-
-                <div class="core">
-                    <span>AA</span>
-                </div>
-
-                <div class="floating-card">
-                    <span>01</span>
-                    <p data-en="CREATIVE MIND" data-ar="عقل مبدع">
-                        CREATIVE MIND
-                    </p>
                 </div>
 
             </div>
 
         </section>
 
-        <!-- About -->
-        <section class="section about" id="about">
+        <!-- ABOUT -->
+        <section class="section reveal" id="about">
 
             <p class="section-label" data-en="01 / ABOUT ME" data-ar="01 / نبذة عني">
                 01 / ABOUT ME
             </p>
 
-            <h2 data-en="Building ideas into reality." data-ar="أحوّل الأفكار إلى واقع.">
-                Building ideas into reality.
+            <h2 data-en="Building Digital Experiences" data-ar="أصنع تجارب رقمية">
+                Building Digital Experiences
             </h2>
 
             <p class="section-description"
-               data-en="I'm a developer in progress, passionate about programming, artificial intelligence and building useful digital products."
-               data-ar="أنا مطور في بداية رحلتي، شغوف بالبرمجة والذكاء الاصطناعي وبناء المنتجات الرقمية.">
-                I'm a developer in progress, passionate about
-                programming, artificial intelligence and
-                building useful digital products.
+                data-en="I'm a web development enthusiast focused on building modern websites and practical digital solutions. My goal is to combine clean design, useful functionality and a smooth user experience."
+                data-ar="أنا مهتم بتطوير المواقع الإلكترونية وبناء الحلول الرقمية العملية. هدفي هو الجمع بين التصميم الاحترافي والوظائف المفيدة وتجربة الاستخدام السلسة.">
+                I'm a web development enthusiast focused on building
+                modern websites and practical digital solutions.
+                My goal is to combine clean design, useful functionality
+                and a smooth user experience.
             </p>
 
         </section>
 
-        <!-- Skills -->
-        <section class="section skills" id="skills">
+        <!-- SKILLS -->
+        <section class="section reveal" id="skills">
 
-            <p class="section-label" data-en="02 / TECHNOLOGIES" data-ar="02 / التقنيات">
-                02 / TECHNOLOGIES
+            <p class="section-label" data-en="02 / MY SKILLS" data-ar="02 / مهاراتي">
+                02 / MY SKILLS
             </p>
 
-            <h2 data-en="My Technical Skills" data-ar="مهاراتي التقنية">
-                My Technical Skills
+            <h2 data-en="Technologies & Skills" data-ar="التقنيات والمهارات">
+                Technologies & Skills
             </h2>
 
             <p class="section-description"
-               data-en="Technologies I'm learning and using to build digital experiences."
-               data-ar="التقنيات التي أتعلمها وأستخدمها لبناء تجارب رقمية.">
-                Technologies I'm learning and using to build
-                digital experiences.
+                data-en="Technologies and tools used in my web development projects."
+                data-ar="التقنيات والأدوات المستخدمة في مشاريع تطوير المواقع.">
+                Technologies and tools used in my web development projects.
             </p>
 
             <div class="skills-grid">
 
                 <div class="skill-card">
-                    <span>01</span>
-                    <h3>HTML</h3>
-                    <p data-en="Structure" data-ar="بناء الهيكل">Structure</p>
+
+                    <span>01 / FRONT-END</span>
+                    <h3>Front-End</h3>
+
+                    <p class="skill-description"
+                        data-en="Building responsive interfaces and interactive user experiences."
+                        data-ar="إنشاء واجهات متجاوبة وتجارب استخدام تفاعلية.">
+                        Building responsive interfaces and interactive user experiences.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
-                    <span>02</span>
-                    <h3>CSS</h3>
-                    <p data-en="Design" data-ar="التصميم">Design</p>
+
+                    <span>02 / BACK-END</span>
+                    <h3>Back-End</h3>
+
+                    <p class="skill-description"
+                        data-en="Server-side functionality and application logic."
+                        data-ar="وظائف الخادم ومنطق عمل التطبيقات.">
+                        Server-side functionality and application logic.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>APIs</span>
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
-                    <span>03</span>
-                    <h3>JavaScript</h3>
-                    <p data-en="Interaction" data-ar="التفاعل">Interaction</p>
+
+                    <span>03 / DATABASE</span>
+                    <h3>Database Management</h3>
+
+                    <p class="skill-description"
+                        data-en="Organizing and managing application data."
+                        data-ar="تنظيم وإدارة بيانات التطبيقات.">
+                        Organizing and managing application data.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>MongoDB</span>
+                        <span>MySQL</span>
+                        <span>Database Design</span>
+                    </div>
+
                 </div>
 
                 <div class="skill-card">
-                    <span>04</span>
-                    <h3>AI</h3>
-                    <p data-en="Exploring" data-ar="استكشاف وتعلم">Exploring</p>
+
+                    <span>04 / TOOLS</span>
+                    <h3>Development Tools</h3>
+
+                    <p class="skill-description"
+                        data-en="Tools used for development, testing and version control."
+                        data-ar="أدوات التطوير والاختبار وإدارة إصدارات المشاريع.">
+                        Tools used for development, testing and version control.
+                    </p>
+
+                    <div class="skill-tags">
+                        <span>VS Code</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>Chrome DevTools</span>
+                    </div>
+
                 </div>
 
             </div>
 
         </section>
 
-        <!-- Projects -->
-        <section class="section projects" id="projects">
+        <!-- SERVICES -->
+        <section class="section reveal" id="services">
 
-            <p class="section-label" data-en="03 / SELECTED WORK" data-ar="03 / أعمال مختارة">
-                03 / SELECTED WORK
+            <p class="section-label" data-en="03 / WHAT I DO" data-ar="03 / ماذا أقدم">
+                03 / WHAT I DO
             </p>
 
-            <h2 data-en="Projects & Experiments" data-ar="مشاريعي وتجربتي">
-                Projects & Experiments
-            </h2>
+            <h2 data-en="My Services" data-ar="خدماتي">My Services</h2>
 
             <p class="section-description"
-               data-en="A collection of ideas, experiments and digital products."
-               data-ar="مجموعة من الأفكار والتجارب والمنتجات الرقمية.">
-                A collection of ideas, experiments and digital products.
+                data-en="Digital solutions designed to help businesses grow and connect with customers."
+                data-ar="حلول رقمية مصممة لمساعدة الأعمال على النمو والتواصل مع العملاء.">
+                Digital solutions designed to help businesses grow and connect with customers.
+            </p>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <span class="service-number">01</span>
+                    <div class="service-icon">⌘</div>
+
+                    <h3 data-en="Business Websites" data-ar="مواقع الشركات">Business Websites</h3>
+
+                    <p data-en="Professional websites that present your business and services."
+                        data-ar="مواقع احترافية تعرض نشاطك التجاري وخدماتك.">
+                        Professional websites that present your business and services.
+                    </p>
+
+                    <div class="service-tags">
+                        <span data-en="Business" data-ar="الأعمال">Business</span>
+                        <span data-en="Responsive" data-ar="متجاوب">Responsive</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">02</span>
+                    <div class="service-icon">▣</div>
+
+                    <h3 data-en="E-Commerce Websites" data-ar="المتاجر الإلكترونية">E-Commerce Websites</h3>
+
+                    <p data-en="Online stores designed to showcase products and support online shopping."
+                        data-ar="متاجر إلكترونية لعرض المنتجات وتسهيل التسوق عبر الإنترنت.">
+                        Online stores designed to showcase products and support online shopping.
+                    </p>
+
+                    <div class="service-tags">
+                        <span data-en="Online Store" data-ar="متجر إلكتروني">Online Store</span>
+                        <span data-en="Products" data-ar="المنتجات">Products</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">03</span>
+                    <div class="service-icon">◈</div>
+
+                    <h3 data-en="Landing Pages" data-ar="صفحات الهبوط">Landing Pages</h3>
+
+                    <p data-en="Focused landing pages for products, services and marketing campaigns."
+                        data-ar="صفحات مخصصة للمنتجات والخدمات والحملات التسويقية.">
+                        Focused landing pages for products, services and marketing campaigns.
+                    </p>
+
+                    <div class="service-tags">
+                        <span data-en="Marketing" data-ar="التسويق">Marketing</span>
+                        <span data-en="UI Design" data-ar="تصميم الواجهات">UI Design</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">04</span>
+                    <div class="service-icon">▤</div>
+
+                    <h3 data-en="Dashboard Systems" data-ar="أنظمة لوحات التحكم">Dashboard Systems</h3>
+
+                    <p data-en="Management interfaces for organizing business information and operations."
+                        data-ar="واجهات إدارية لتنظيم معلومات وعمليات الأعمال.">
+                        Management interfaces for organizing business information and operations.
+                    </p>
+
+                    <div class="service-tags">
+                        <span data-en="Dashboard" data-ar="لوحة التحكم">Dashboard</span>
+                        <span data-en="Management" data-ar="الإدارة">Management</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">05</span>
+                    <div class="service-icon">◎</div>
+
+                    <h3 data-en="Responsive Design" data-ar="التصميم المتجاوب">Responsive Design</h3>
+
+                    <p data-en="Websites that adapt to desktops, tablets and mobile devices."
+                        data-ar="مواقع تعمل بشكل مناسب على الكمبيوتر والتابلت والموبايل.">
+                        Websites that adapt to desktops, tablets and mobile devices.
+                    </p>
+
+                    <div class="service-tags">
+                        <span>Mobile</span>
+                        <span>Desktop</span>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <span class="service-number">06</span>
+                    <div class="service-icon">✧</div>
+
+                    <h3 data-en="AI-Powered Solutions" data-ar="حلول الذكاء الاصطناعي">AI-Powered Solutions</h3>
+
+                    <p data-en="Exploring intelligent features and AI integrations for web applications."
+                        data-ar="استكشاف الخصائص الذكية ودمج تقنيات الذكاء الاصطناعي في تطبيقات الويب.">
+                        Exploring intelligent features and AI integrations for web applications.
+                    </p>
+
+                    <div class="service-tags">
+                        <span>AI</span>
+                        <span data-en="Integration" data-ar="التكامل">Integration</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHY ME -->
+        <section class="section reveal" id="why-me">
+
+            <p class="section-label" data-en="04 / WHY WORK WITH ME" data-ar="04 / لماذا تعمل معي">
+                04 / WHY WORK WITH ME
+            </p>
+
+            <h2 data-en="A Better Digital Experience" data-ar="تجربة رقمية أفضل">
+                A Better Digital Experience
+            </h2>
+
+            <div class="why-grid">
+
+                <div class="why-card">
+                    <span>01</span>
+                    <h3 data-en="Modern Design" data-ar="تصميم عصري">Modern Design</h3>
+                    <p data-en="Clean and modern interfaces designed around your business identity."
+                        data-ar="واجهات عصرية ومنظمة تتناسب مع هوية نشاطك التجاري.">
+                        Clean and modern interfaces designed around your business identity.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <span>02</span>
+                    <h3 data-en="Responsive Experience" data-ar="تجربة متجاوبة">Responsive Experience</h3>
+                    <p data-en="Layouts designed to work across different screen sizes."
+                        data-ar="تصميمات تعمل على مختلف أحجام الشاشات.">
+                        Layouts designed to work across different screen sizes.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <span>03</span>
+                    <h3 data-en="Clear Communication" data-ar="تواصل واضح">Clear Communication</h3>
+                    <p data-en="Understanding your requirements and keeping you informed throughout the project."
+                        data-ar="فهم متطلباتك وإبقاؤك على اطلاع بمراحل تنفيذ المشروع.">
+                        Understanding your requirements and keeping you informed throughout the project.
+                    </p>
+                </div>
+
+                <div class="why-card">
+                    <span>04</span>
+                    <h3 data-en="Attention to Detail" data-ar="الاهتمام بالتفاصيل">Attention to Detail</h3>
+                    <p data-en="Focusing on usability, consistency and the details that improve the final result."
+                        data-ar="الاهتمام بسهولة الاستخدام والتناسق والتفاصيل التي تحسن النتيجة النهائية.">
+                        Focusing on usability, consistency and the details that improve the final result.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section reveal" id="projects">
+
+            <p class="section-label" data-en="05 / SELECTED WORK" data-ar="05 / أعمال مختارة">
+                05 / SELECTED WORK
+            </p>
+
+            <h2 data-en="Featured Projects" data-ar="أبرز المشاريع">Featured Projects</h2>
+
+            <p class="section-description"
+                data-en="A selection of digital projects and concepts."
+                data-ar="مجموعة من المشاريع والتجارب الرقمية.">
+                A selection of digital projects and concepts.
             </p>
 
             <div class="project-grid">
 
-                <!-- PROJECT 01: COGNIA / EVA -->
+                <!-- COGNIA -->
                 <article class="project-card">
 
-                    <span class="project-number" data-en="PROJECT 01" data-ar="المشروع 01">
-                        PROJECT 01
-                    </span>
+                    <div class="project-card-top">
+                        <span class="project-number" data-en="PROJECT 01" data-ar="المشروع 01">PROJECT 01</span>
+                        <span class="project-status" data-en="IN DEVELOPMENT" data-ar="قيد التطوير">IN DEVELOPMENT</span>
+                    </div>
 
-                    <div class="project-icon">✧</div>
+                    <div class="project-preview cognia-preview">
+                        <div class="preview-navbar">
+                            <span>COGNIA</span>
+                            <span data-en="AI SYSTEM" data-ar="نظام الذكاء الاصطناعي">AI SYSTEM</span>
+                        </div>
+
+                        <div class="preview-content">
+                            <span data-en="INTELLIGENT LEARNING" data-ar="التعلم الذكي">INTELLIGENT LEARNING</span>
+                            <h4>EVA AI</h4>
+                            <p data-en="BUILDING INTELLIGENCE" data-ar="نبني الذكاء">BUILDING INTELLIGENCE</p>
+                            <span class="preview-button" data-en="EXPLORE" data-ar="استكشف">EXPLORE</span>
+                        </div>
+                    </div>
+
+                    <span class="project-category" data-en="AI & EDUCATION" data-ar="الذكاء الاصطناعي والتعليم">
+                        AI & EDUCATION
+                    </span>
 
                     <h3>COGNIA / EVA</h3>
 
-                    <p data-en="An AI-powered language learning experience."
-                       data-ar="منصة تعليم لغات مدعومة بالذكاء الاصطناعي.">
-                        An AI-powered language learning experience.
+                    <p data-en="An AI-powered language learning concept designed to create a more interactive and personalized learning experience."
+                        data-ar="مشروع تعليمي يعتمد على الذكاء الاصطناعي لتقديم تجربة تعلم لغات أكثر تفاعلاً وتخصيصاً.">
+                        An AI-powered language learning concept designed to create a more interactive and personalized learning experience.
                     </p>
 
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
+                    <div class="project-features">
+                        <span data-en="AI Learning" data-ar="التعلم بالذكاء الاصطناعي">AI Learning</span>
+                        <span data-en="Interactive UI" data-ar="واجهة تفاعلية">Interactive UI</span>
+                        <span data-en="Language Education" data-ar="تعليم اللغات">Language Education</span>
                     </div>
 
-                    <span class="project-status"
-                          data-en="IN DEVELOPMENT" data-ar="قيد التطوير">
-                        IN DEVELOPMENT
-                    </span>
-
-                    <button class="project-details-btn" type="button"
-                            data-project="cognia"
-                            data-en="View Details" data-ar="عرض التفاصيل">
-                        View Details
+                    <button class="project-details-btn"
+                        type="button"
+                        data-project="cognia"
+                        data-en="View Project Details"
+                        data-ar="عرض تفاصيل المشروع">
+                        View Project Details
                     </button>
 
                 </article>
 
-                <!-- PROJECT 02: IRON HOUSE -->
+                <!-- IRON HOUSE -->
                 <article class="project-card">
 
-                    <span class="project-number" data-en="PROJECT 02" data-ar="المشروع 02">
-                        PROJECT 02
+                    <div class="project-card-top">
+                        <span class="project-number" data-en="PROJECT 02" data-ar="المشروع 02">PROJECT 02</span>
+                        <span class="project-status" data-en="COMPLETED" data-ar="مكتمل">COMPLETED</span>
+                    </div>
+
+                    <div class="project-preview iron-preview">
+                        <img src="iron-house.webp.png"
+                            alt="IRON HOUSE Fitness Website Preview"
+                            class="project-image">
+                    </div>
+
+                    <span class="project-category" data-en="FITNESS & BUSINESS" data-ar="اللياقة والأعمال">
+                        FITNESS & BUSINESS
                     </span>
-
-   <div class="project-preview iron-preview">
-
-    <div class="preview-navbar">
-        <span>IRON HOUSE</span>
-        <span>☰</span>
-    </div>
-
-    <div class="preview-content">
-
-        <span data-en="NO EXCUSES" data-ar="لا أعذار">
-            NO EXCUSES
-        </span>
-
-        <h4 data-en="BUILD YOUR BEST VERSION"
-            data-ar="اصنع أفضل نسخة من نفسك">
-            BUILD YOUR<br>BEST VERSION
-        </h4>
-
-        <p data-en="TRAIN HARD. STAY STRONG."
-           data-ar="تدرب بقوة. كن أقوى.">
-            TRAIN HARD. STAY STRONG.
-        </p>
-
-        <div class="preview-button"
-             data-en="JOIN NOW"
-             data-ar="اشترك الآن">
-            JOIN NOW
-        </div>
-
-    </div>
-</div>
 
                     <h3>IRON HOUSE</h3>
 
-                    <p data-en="A modern fitness club website featuring membership plans, trainer profiles, interactive FAQ and responsive design."
-                       data-ar="موقع نادي رياضي حديث يضم خطط العضوية وملفات المدربين والأسئلة الشائعة وتصميماً متجاوباً.">
-                        A modern fitness club website featuring
-                        membership plans, trainer profiles,
-                        interactive FAQ and responsive design.
+                    <p data-en="A modern fitness website designed to present gym services, membership information and a strong brand identity."
+                        data-ar="موقع رياضي عصري لعرض خدمات الجيم ومعلومات الاشتراك وتقديم هوية بصرية قوية.">
+                        A modern fitness website designed to present gym services, membership information and a strong brand identity.
                     </p>
 
-                    <div class="project-tags">
+                    <div class="project-features">
                         <span>HTML</span>
                         <span>CSS</span>
                         <span>JavaScript</span>
+                        <span data-en="Responsive Design" data-ar="تصميم متجاوب">Responsive Design</span>
                     </div>
 
-                    <span class="project-status"
-                          data-en="COMPLETED" data-ar="مكتمل">
-                        COMPLETED
-                    </span>
+                    <div class="project-actions">
 
-                    <a
-                        href="https://abdulrahman1anwar-lang.github.io/iron-house-gym/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-details-btn project-live-link"
-                        data-en="Live Demo ↗"
-                        data-ar="معاينة الموقع ↗">
-                        Live Demo ↗
-                    </a>
+                        <a href="https://abdulrahman1anwar-lang.github.io/iron-house-gym/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="primary-btn project-live-link"
+                            data-en="Live Demo"
+                            data-ar="عرض الموقع">
+                            Live Demo
+                        </a>
 
-                    <a
-                        href="https://github.com/abdulrahman1anwar-lang/iron-house-gym"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="project-details-btn project-live-link"
-                        data-en="Source Code ↗"
-                        data-ar="الكود المصدري ↗">
-                        Source Code ↗
-                    </a>
+                        <a href="https://github.com/abdulrahman1anwar-lang/iron-house-gym"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="secondary-btn project-source-link"
+                            data-en="Source Code"
+                            data-ar="الكود المصدري">
+                            Source Code
+                        </a>
+
+                    </div>
 
                 </article>
 
-                <!-- PROJECT 03: COMING SOON -->
-                <article class="project-card">
+                <!-- UPCOMING -->
+                <article class="project-card upcoming-project">
 
-                    <span class="project-number" data-en="PROJECT 03" data-ar="المشروع 03">
-                        PROJECT 03
-                    </span>
-
-                    <div class="project-icon">⌘</div>
-
-                    <h3 data-en="COMING SOON" data-ar="قريباً">COMING SOON</h3>
-
-                    <p data-en="A new digital experience is on the way."
-                       data-ar="تجربة رقمية جديدة قيد التخطيط.">
-                        A new digital experience is on the way.
-                    </p>
-
-                    <div class="project-tags">
-                        <span data-en="EXPERIMENT" data-ar="تجربة">EXPERIMENT</span>
+                    <div class="project-card-top">
+                        <span class="project-number" data-en="PROJECT 03" data-ar="المشروع 03">PROJECT 03</span>
+                        <span class="project-status" data-en="COMING SOON" data-ar="قريباً">COMING SOON</span>
                     </div>
 
-                    <span class="project-status"
-                          data-en="PLANNED" data-ar="مخطط له">
-                        PLANNED
+                    <div class="project-preview">
+                        <div class="preview-navbar">
+                            <span>ONLINE STORE</span>
+                            <span data-en="PROJECT 03" data-ar="المشروع 03">PROJECT 03</span>
+                        </div>
+
+                        <div class="preview-content">
+                            <span data-en="COMMERCE EXPERIENCE" data-ar="تجربة التجارة الإلكترونية">COMMERCE EXPERIENCE</span>
+                            <h4 data-en="YOUR NEXT STORE" data-ar="متجرك القادم">YOUR NEXT STORE</h4>
+                            <p data-en="DESIGNED FOR BUSINESS" data-ar="مصمم للأعمال">DESIGNED FOR BUSINESS</p>
+                        </div>
+                    </div>
+
+                    <span class="project-category" data-en="E-COMMERCE" data-ar="التجارة الإلكترونية">
+                        E-COMMERCE
                     </span>
 
-                    <button class="project-details-btn" type="button"
-                            data-project="upcoming"
-                            data-en="View Details" data-ar="عرض التفاصيل">
-                        View Details
+                    <h3>ONLINE STORE</h3>
+
+                    <p data-en="An upcoming e-commerce concept focused on product presentation and online shopping."
+                        data-ar="فكرة متجر إلكتروني قيد التخطيط، تركز على عرض المنتجات وتجربة التسوق عبر الإنترنت.">
+                        An upcoming e-commerce concept focused on product presentation and online shopping.
+                    </p>
+
+                    <div class="project-features">
+                        <span data-en="E-Commerce" data-ar="التجارة الإلكترونية">E-Commerce</span>
+                        <span data-en="Product Catalog" data-ar="كتالوج المنتجات">Product Catalog</span>
+                        <span data-en="Online Shopping" data-ar="التسوق الإلكتروني">Online Shopping</span>
+                    </div>
+
+                    <button class="project-details-btn"
+                        type="button"
+                        data-project="upcoming"
+                        data-en="Project Preview"
+                        data-ar="معاينة المشروع">
+                        Project Preview
                     </button>
 
                 </article>
@@ -370,80 +593,217 @@
 
         </section>
 
-        <!-- Project Modal -->
-        <div class="project-modal" id="project-modal"
-             role="dialog" aria-modal="true"
-             aria-labelledby="modal-title" aria-hidden="true">
+        <!-- PROJECT INQUIRY -->
+        <section class="section project-inquiry reveal" id="inquiry">
 
-            <div class="modal-content">
-
-                <button class="modal-close" id="modal-close"
-                        type="button" aria-label="Close dialog">
-                    &times;
-                </button>
-
-                <p class="section-label"
-                   data-en="PROJECT DETAILS" data-ar="تفاصيل المشروع">
-                    PROJECT DETAILS
-                </p>
-
-                <h2 id="modal-title">COGNIA / EVA</h2>
-
-                <p id="modal-description">
-                    COGNIA is an ambitious AI project.
-                </p>
-
-                <div class="project-tags" id="modal-tags">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                    <span>JavaScript</span>
-                    <span>Artificial Intelligence</span>
-                </div>
-
-                <span class="project-status" id="modal-status">
-                    IN DEVELOPMENT
-                </span>
-
-            </div>
-
-        </div>
-
-        <!-- Contact -->
-        <section class="section contact" id="contact">
-
-            <p class="section-label" data-en="04 / GET IN TOUCH" data-ar="04 / تواصل معي">
-                04 / GET IN TOUCH
+            <p class="section-label" data-en="06 / START A PROJECT" data-ar="06 / ابدأ مشروعك">
+                06 / START A PROJECT
             </p>
 
-            <h2 data-en="Let's build something great." data-ar="لنبنِ شيئاً مميزاً معاً.">
-                Let's build something great.
+            <h2 data-en="Have a Project in Mind?" data-ar="هل لديك مشروع في ذهنك؟">
+                Have a Project in Mind?
             </h2>
 
-            <p data-en="Have an idea? Let's talk." data-ar="لديك فكرة؟ دعنا نتحدث.">
-                Have an idea? Let's talk.
+            <p class="section-description"
+                data-en="Tell me about your idea and let's discuss how to bring it to life."
+                data-ar="أخبرني عن فكرتك ولنناقش كيفية تحويلها إلى مشروع حقيقي.">
+                Tell me about your idea and let's discuss how to bring it to life.
+            </p>
+
+            <form class="inquiry-form" id="inquiry-form">
+
+                <div class="form-group">
+
+                    <label for="client-name" data-en="Your Name" data-ar="اسمك">
+                        Your Name
+                    </label>
+
+                    <input type="text"
+                        id="client-name"
+                        name="name"
+                        placeholder="Enter your name"
+                        data-placeholder-en="Enter your name"
+                        data-placeholder-ar="اكتب اسمك"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="client-email" data-en="Email Address" data-ar="البريد الإلكتروني">
+                        Email Address
+                    </label>
+
+                    <input type="email"
+                        id="client-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        data-placeholder-en="Enter your email"
+                        data-placeholder-ar="اكتب بريدك الإلكتروني"
+                        required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="project-type" data-en="Project Type" data-ar="نوع المشروع">
+                        Project Type
+                    </label>
+
+                    <select id="project-type" name="project-type" required>
+
+                        <option value=""
+                            data-en="Select project type"
+                            data-ar="اختر نوع المشروع">
+                            Select project type
+                        </option>
+
+                        <option value="Business Website"
+                            data-en="Business Website"
+                            data-ar="موقع شركة أو نشاط تجاري">
+                            Business Website
+                        </option>
+
+                        <option value="E-Commerce"
+                            data-en="E-Commerce"
+                            data-ar="متجر إلكتروني">
+                            E-Commerce
+                        </option>
+
+                        <option value="Landing Page"
+                            data-en="Landing Page"
+                            data-ar="صفحة هبوط">
+                            Landing Page
+                        </option>
+
+                        <option value="Dashboard"
+                            data-en="Dashboard System"
+                            data-ar="نظام لوحة تحكم">
+                            Dashboard System
+                        </option>
+
+                        <option value="Other"
+                            data-en="Other"
+                            data-ar="أخرى">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="project-budget"
+                        data-en="Estimated Budget"
+                        data-ar="الميزانية المتوقعة">
+                        Estimated Budget
+                    </label>
+
+                    <select id="project-budget" name="budget">
+
+                        <option value=""
+                            data-en="Select your budget"
+                            data-ar="اختر ميزانيتك">
+                            Select your budget
+                        </option>
+
+                        <option value="Under $100"
+                            data-en="Under $100"
+                            data-ar="أقل من 100 دولار">
+                            Under $100
+                        </option>
+
+                        <option value="$100 - $300"
+                            data-en="$100 - $300"
+                            data-ar="من 100 إلى 300 دولار">
+                            $100 - $300
+                        </option>
+
+                        <option value="$300 - $500"
+                            data-en="$300 - $500"
+                            data-ar="من 300 إلى 500 دولار">
+                            $300 - $500
+                        </option>
+
+                        <option value="$500+"
+                            data-en="$500+"
+                            data-ar="أكثر من 500 دولار">
+                            $500+
+                        </option>
+
+                        <option value="Not decided"
+                            data-en="Not decided"
+                            data-ar="لم يتم تحديد الميزانية">
+                            Not decided
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group full-width">
+
+                    <label for="project-details"
+                        data-en="Project Details"
+                        data-ar="تفاصيل المشروع">
+                        Project Details
+                    </label>
+
+                    <textarea id="project-details"
+                        name="details"
+                        placeholder="Tell me about your project..."
+                        data-placeholder-en="Tell me about your project..."
+                        data-placeholder-ar="اكتب تفاصيل المشروع الذي تريد تنفيذه..."
+                        required></textarea>
+
+                </div>
+
+                <button type="submit"
+                    class="inquiry-submit"
+                    data-en="Send Project Inquiry"
+                    data-ar="إرسال طلب المشروع">
+                    Send Project Inquiry
+                </button>
+
+            </form>
+
+            <p class="inquiry-note"
+                data-en="Your project details will help me understand your requirements."
+                data-ar="تفاصيل مشروعك ستساعدني على فهم متطلباتك.">
+                Your project details will help me understand your requirements.
+            </p>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact reveal" id="contact">
+
+            <p class="section-label" data-en="07 / GET IN TOUCH" data-ar="07 / تواصل معي">
+                07 / GET IN TOUCH
+            </p>
+
+            <h2 data-en="Let's Build Something Great" data-ar="لنبنِ شيئاً مميزاً">
+                Let's Build Something Great
+            </h2>
+
+            <p data-en="Have an idea or need a website? Get in touch."
+                data-ar="لديك فكرة أو تحتاج إلى موقع إلكتروني؟ تواصل معي.">
+                Have an idea or need a website? Get in touch.
             </p>
 
             <div class="contact-links">
 
-                <a href="https://wa.me/201040147079?text=Hello%20Abdelrahman%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect%20with%20you."
-                   target="_blank" rel="noopener noreferrer"
-                   class="whatsapp-link" aria-label="Contact Abdelrahman on WhatsApp">
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                        <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.2 1.6 6L0 24l6.4-1.7a11.8 11.8 0 0 0 5.7 1.5h.1c6.5 0 11.8-5.3 11.8-11.8 0-3.2-1.2-6.2-3.5-8.5ZM12.1 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.3c0-5.5 4.4-9.9 9.9-9.9 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.5-4.4 10-9.9 10Zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6-.1-.2-.7-1.6-1-2.1-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.5s1.2 2.9 1.4 3.1c.2.2 2.3 3.5 5.5 4.9.8.3 1.4.5 1.8.6.8.3 1.5.2 2 .1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4Z"/>
-                    </svg>
-
-                    <span data-en="WhatsApp" data-ar="واتساب">WhatsApp</span>
+                <a href="https://wa.me/201040147079"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="whatsapp-link">
+                    <span>WhatsApp</span>
                 </a>
 
                 <a href="mailto:abdulrahman.1anwar@gmail.com?subject=Portfolio%20Inquiry"
-                   class="email-link" aria-label="Send Abdelrahman an email">
-
-                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                        <path d="M3 4h18a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm9 8.5L21 7V6l-9 5.5L3 6v1l9 5.5Z"/>
-                    </svg>
-
-                    <span data-en="Email Me" data-ar="راسلني بالبريد">Email Me</span>
+                    class="email-link">
+                    <span data-en="Email Me" data-ar="راسلني">Email Me</span>
                 </a>
 
             </div>
@@ -452,19 +812,54 @@
 
     </main>
 
-    <button id="back-to-top" type="button"
-            aria-label="Back to top" title="Back to top">
+    <!-- PROJECT DETAILS MODAL -->
+    <div class="project-modal" id="project-modal">
+
+        <div class="modal-content">
+
+            <button class="modal-close"
+                id="modal-close"
+                type="button"
+                aria-label="Close modal">
+                ×
+            </button>
+
+            <p class="section-label"
+                data-en="PROJECT DETAILS"
+                data-ar="تفاصيل المشروع">
+                PROJECT DETAILS
+            </p>
+
+            <h2 id="modal-title">Project Title</h2>
+
+            <p id="modal-description">
+                Project description will appear here.
+            </p>
+
+            <div class="project-tags" id="modal-tags"></div>
+
+            <span class="project-status" id="modal-status"></span>
+
+        </div>
+
+    </div>
+
+    <!-- BACK TO TOP -->
+    <button id="back-to-top" type="button" aria-label="Back to top">
         ↑
     </button>
 
+    <!-- FOOTER -->
     <footer>
+
         <p>
             © <span id="year"></span>
-            <span>Abdelrahman Anwar.</span>
-            <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">
-                All rights reserved.
+            Abdelrahman Anwar.
+            <span data-en="All Rights Reserved." data-ar="جميع الحقوق محفوظة.">
+                All Rights Reserved.
             </span>
         </p>
+
     </footer>
 
     <script src="script.js"></script>
